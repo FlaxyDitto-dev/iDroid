@@ -12,6 +12,7 @@ add_compile_options(-Wall -Wextra -Wno-unused-parameter -fno-exceptions -fno-rtt
 
 add_executable(ikernel
   kernel/main.cpp
+  kernel/avc.cpp
   kernel/log.cpp
   kernel/darwin.cpp
   kernel/vm.cpp
@@ -40,6 +41,7 @@ add_executable(ikernel
   kernel/mig.cpp
   kernel/ipc.cpp
   kernel/iosurface.cpp
+  kernel/scaler.cpp
   kernel/gpu.cpp
   kernel/shm.cpp
   kernel/proc.cpp
